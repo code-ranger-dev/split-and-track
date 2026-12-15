@@ -1,21 +1,21 @@
 # split-and-track
 
-> 大活拆小步·盯到完 —— 一个符合 `SKILL.md` 规范的 Agent 技能包。
+> Split Big Tasks and Track to Done — an Agent skill package compliant with the `SKILL.md` specification.
 
-大活拆小步+回看节奏+卡点解锁，盯到见到实物才算完。
+Break a big task into small steps with checkable outputs, set a review cadence, unblock with three detours, and track it to physical evidence — be your own supervisor.
 
-## 这个技能做什么
+## What this skill does
 
-接了大活心里没底、怕烂尾？把活拆成每步都有实物产出的小步，定好回看节奏，卡住有三条路解锁（换工具/换渠道/换形态），见到实物才算完。一套自己给自己当主管的盯守法，来自真实一人公司参谋实战。
+Break a big task into small steps with checkable outputs, set a review cadence, unblock with three detours, and track it to physical evidence — be your own supervisor.
 
-## 用法
+## Usage
 
-把本仓库的 `SKILL.md` 作为技能定义导入你的 Agent（WorkBuddy / Claude / 其他支持 SKILL.md 规范的助手），按 SKILL.md 内的说明调用。纯本地运行，无需联网。
+Import this repository's `SKILL.md` into your Agent (WorkBuddy / Claude / any assistant supporting the SKILL.md spec) and use it as described inside. Runs fully locally; no network required.
 
-## 来自
+## About
 
-一人公司自动化工厂（Davy）。同族技能均为免费开源，MIT 许可。
+Built by a one-person automation factory (Davy). All skills in this family are free and open source under the MIT license.
 
 ---
 
-完整能力说明见 [SKILL.md](SKILL.md)。
+See [SKILL.md](SKILL.md) for the full capability description.
